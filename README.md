@@ -12,6 +12,8 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [AMEX YNAB Import](https://github.com/GraysonCAdams/amex-ynab-import) This tool lets you import all transactions from American Express with just one command, saving you 5-10 minutes a day.
 
+- [Bank CSV checker](https://benjibeeptan.github.io/bank-csv-checker/) Checks a bank or broker statement CSV in your browser before you import it into YNAB or any other budgeting app. Flags amounts that would lose their decimal point or sign (long decimals, scientific notation, European `1.234,56`, DR/CR) and copies a cleaned CSV. Files never leave your browser.
+
 - [bank2ynab](https://github.com/bank2ynab/bank2ynab#bank2ynab) Automatically detects your export CSV format and converts it into a YNAB CSV file. 50+ banks already supported. This project consolidates many other projects into a standardized approach.
 
 - [Beyond Rule 4](https://beyondrule4.jmmorrissey.com/home) turns your YNAB data into a chart that shows how far along you are in your journey to financial independence.
