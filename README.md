@@ -66,6 +66,8 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [Undebt.it](https://undebt.it/) An online debt snowball/avalanche planner with direct YNAB syncronization.
 
+- [WalletFeed](https://walletfeed.app/guides/apple-card-to-ynab/) iPhone app that sends Apple Card, Apple Cash and Savings transactions to a YNAB account through the YNAB API, including earlier history and pending charges. US only, iOS 26 or later; YNAB sync is a paid feature.
+
 - [YNAB Balance Shortcut](https://www.reddit.com/r/shortcuts/comments/9htwei/have_siri_tell_you_a_ynab_budget_category_balance/?st=JMDZFO4P&sh=1fbb993a) - Have Siri tell you a YNAB budget category balance
 
 - [YNAB Buddy](https://github.com/nielsmaerten/ynab-buddy) Import (csv) files from *any*(!) bank directly into your YNAB Budget.
