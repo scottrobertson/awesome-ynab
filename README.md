@@ -4,13 +4,7 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 ### Projects
 
-- [Allowance for YNAB](https://itunes.apple.com/us/app/allowance-for-ynab/id1422989571) Allowance for YNAB is a companion app to the You Need a Budget service that allows you to select the categories you are most interested in and display them in places where you can, at a glance, see your available balances and make better spending decisions.
-
 - [Amazon Gappscript YNAB Sync](https://github.com/samdenty/ynab-amazon-gappscript-sync) Auto splits YNAB transactions into itemized breakdowns with memos of product names. Uses gappscript which can run in the cloud on gmail servers.
-
-- [Amazon YNAB Sync](https://github.com/GraysonCAdams/amazon-ynab-sync) A mailbox watcher that automatically updates YNAB Amazon.com transaction memos with the Amazon item names
-
-- [AMEX YNAB Import](https://github.com/GraysonCAdams/amex-ynab-import) This tool lets you import all transactions from American Express with just one command, saving you 5-10 minutes a day.
 
 - [Bank CSV checker](https://benjibeeptan.github.io/bank-csv-checker/) Checks a bank or broker statement CSV in your browser before you import it into YNAB or any other budgeting app. Flags amounts that would lose their decimal point or sign (long decimals, scientific notation, European `1.234,56`, DR/CR) and copies a cleaned CSV. Files never leave your browser.
 
@@ -71,8 +65,6 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 - [WalletFeed](https://walletfeed.app/guides/apple-card-to-ynab/) iPhone app that sends Apple Card, Apple Cash and Savings transactions to a YNAB account through the YNAB API, including earlier history and pending charges. US only, iOS 26 or later; YNAB sync is a paid feature.
 
 - [YNAB Balance Shortcut](https://www.reddit.com/r/shortcuts/comments/9htwei/have_siri_tell_you_a_ynab_budget_category_balance/?st=JMDZFO4P&sh=1fbb993a) - Have Siri tell you a YNAB budget category balance
-
-- [YNAB Buddy](https://github.com/nielsmaerten/ynab-buddy) Import (csv) files from *any*(!) bank directly into your YNAB Budget.
 
 - [YNAB HA (HACS)](https://github.com/DeLuca21/ynab-ha) Custom integration connecting YNAB with Home Assistant. Displays budgets, accounts, and categories as sensors, each with detailed attributes such as balances, spending, goals, and insights to help track financial health. Fully installable via HACS.
 
