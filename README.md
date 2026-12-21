@@ -21,6 +21,7 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 - [bunq2ynab](https://github.com/wesselt/bunq2ynab) Python script to import transactions from bunq bank to YNAB.  Supports listening to messages from bunq so your payments show up in YNAB seconds after you pay.
 
 - [Calendar for YNAB](https://calendarforynab.com) Turn your YNAB transactions into calendar events. Calendar for YNAB lets you see exactly what you spent and when, right alongside the rest of your life. Works in Apple Calendar, Google Calendar, Outlook, or any app that supports iCalendar subscriptions.
+- [caspion](https://github.com/brafdlog/caspion) Automatically exports transactions from Israeli financial institutions to YNAB (and other budget tools).
 
 - [Categorization Budget Helper](https://github.com/plmrph/budget-helper) a local, open-source app that speeds up YNAB transaction review. It batch-syncs with YNAB, can search your email for relevant emails, and uses a locally trained ML model to learn patterns (e.g., same payee ≠ same category depending on amount or day).
 
