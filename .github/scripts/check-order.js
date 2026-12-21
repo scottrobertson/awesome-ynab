@@ -1,5 +1,5 @@
-// Checks that the Projects list in README.md is in alphabetical order (case-insensitive).
-// Exits 1 and prints the first out-of-order pairs if not.
+// Checks that the Projects list in README.md is in alphabetical order (case-insensitive),
+// with a blank line above each project. Exits 1 and prints the problems if not.
 
 const fs = require("fs");
 const path = require("path");
@@ -42,7 +42,17 @@ if (problems.length > 0) {
     );
   }
   console.error(`\n${problems.length} entry/entries out of order.`);
-  process.exit(1);
 }
 
-console.log(`Projects list is in alphabetical order (${names.length} entries).`);
+const missingBlank = names.filter(({ line }) => lines[line - 2].trim() !== "");
+
+if (missingBlank.length > 0) {
+  console.error("Projects need a blank line between them:\n");
+  for (const { name, line } of missingBlank) {
+    console.error(`  "${name}" (line ${line}) needs a blank line above it`);
+  }
+}
+
+if (problems.length > 0 || missingBlank.length > 0) process.exit(1);
+
+console.log(`Projects list is in alphabetical order with blank lines between entries (${names.length} entries).`);

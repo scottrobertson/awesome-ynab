@@ -1,4 +1,4 @@
-name: Check project order
+name: Check project list
 
 on:
   pull_request:
