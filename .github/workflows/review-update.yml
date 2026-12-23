@@ -1,0 +1,14 @@
+name: Review update
+
+on: pull_request
+
+permissions: {}
+
+jobs:
+  review-update:
+    uses: scottrobertson/renovate-config/.github/workflows/review-update.yml@main
+    permissions:
+      contents: read
+      pull-requests: write
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
