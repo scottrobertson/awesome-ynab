@@ -28,6 +28,8 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [Cryptonabber Sync](https://codeberg.org/jrh3k5/cryptonabber-sync) A tool used to automate the synchronization of cryptocurrency accounts with YNAB accounts.
 
+- [DollarAMP](https://dollaramp.com) An iPhone and iPad companion for YNAB. See your projected balance for every day up to 90 days ahead, the first day you run low, your debt payoff date, savings goals that span categories, and net worth over time.
+
 - [Fintech to YNAB](https://github.com/fintech-to-ynab/fintech-to-ynab) Automatically push transactions into YNAB from Monzo, Starling and 12 other banks.
 
 - [Fintective](https://fintective.ai) Financial detective for YNAB that automatically finds duplicate charges, subscription price increases, unusual spending patterns, and other transactions worth investigating.
