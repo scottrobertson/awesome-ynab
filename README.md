@@ -38,8 +38,6 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [MCP Server for YNAB](https://github.com/hs737/mcp-server-for-ynab) An MCP server that connects AI assistants (Claude, Codex, Cursor, VS Code and others) to your plan, so you can ask questions in plain language: how a month is going, what is overspent, which transactions still need a category, what your subscriptions cost a year. Read-only by default — the write tools are not registered at all unless you opt in — and every write records the state before it, so it can be undone.
 
-- [Moneylight](https://moneylight.app) A weekly cash flow forecast for YNAB. See your projected checking balance for the weeks ahead, catch low weeks before they happen, and plan around bills, paychecks, and credit card payments. Read-only, so it never changes anything in YNAB.
-
 - [MoneyMoney2YNAB](https://github.com/krachtstefan/moneymoney2ynab) Export your bank transactions from [MoneyMoney](https://moneymoney-app.com/) for easy YNAB import.
 
 - [Multi Currency](https://ynab-multi-currency.herokuapp.com/) Lets you budget with multiple currencies in a single budget.
@@ -69,8 +67,6 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 - [YNAB Balance Shortcut](https://www.reddit.com/r/shortcuts/comments/9htwei/have_siri_tell_you_a_ynab_budget_category_balance/?st=JMDZFO4P&sh=1fbb993a) - Have Siri tell you a YNAB budget category balance
 
 - [YNAB HA (HACS)](https://github.com/DeLuca21/ynab-ha) Custom integration connecting YNAB with Home Assistant. Displays budgets, accounts, and categories as sensors, each with detailed attributes such as balances, spending, goals, and insights to help track financial health. Fully installable via HACS.
-
-- [YNAB SDK for .net core]( https://github.com/jaboc83/ynab-sdk-dotnetcore) An SDK for .net core to interact with the YNAB Rest API.
 
 - [YNAB Weekly Wrap](https://github.com/SathyaBhat/ynab-weekly-wrap/) A weekly wrap up of You Need A Budget (YNAB) spends, showing all the categories that had spends and highlighting the categories that have spend over the budgeted amounts. Reports are sent via [Telegram API](https://telegram.org/)
 
