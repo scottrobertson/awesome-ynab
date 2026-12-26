@@ -68,8 +68,6 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [YNAB HA (HACS)](https://github.com/DeLuca21/ynab-ha) Custom integration connecting YNAB with Home Assistant. Displays budgets, accounts, and categories as sensors, each with detailed attributes such as balances, spending, goals, and insights to help track financial health. Fully installable via HACS.
 
-- [YNAB SDK for .net core]( https://github.com/jaboc83/ynab-sdk-dotnetcore) An SDK for .net core to interact with the YNAB Rest API.
-
 - [YNAB Weekly Wrap](https://github.com/SathyaBhat/ynab-weekly-wrap/) A weekly wrap up of You Need A Budget (YNAB) spends, showing all the categories that had spends and highlighting the categories that have spend over the budgeted amounts. Reports are sent via [Telegram API](https://telegram.org/)
 
 - [ynab-a-day](https://github.com/troylar/ynab-a-day) A simple and customizable YNAB daily report for your significant other who doesn't care about budgeting, but whom you care about keeping informed.
