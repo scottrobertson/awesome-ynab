@@ -3,6 +3,9 @@ name: Check project list
 on:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   check-order:
     runs-on: ubuntu-latest
