@@ -16,6 +16,8 @@ A list of awesome YNAB projects. A lot of these projects use the YNAB API, and c
 
 - [Calendar for YNAB](https://calendarforynab.com) Turn your YNAB transactions into calendar events. Calendar for YNAB lets you see exactly what you spent and when, right alongside the rest of your life. Works in Apple Calendar, Google Calendar, Outlook, or any app that supports iCalendar subscriptions.
 
+- [CAMT and MT940 to OFX or QIF](https://bankdatei.pitufo-holdings.de/en/camt-mt940-to-ofx-qif/) Converts the bank statement files many European banks provide (CAMT.053, MT940) into OFX or QIF, two of the file types YNAB can import. Runs in your browser, nothing is uploaded, and if the statement contains both balances, it checks that they match the transactions. One file at a time is free; saving several files together needs a one-time key (€19 plus VAT).
+
 - [caspion](https://github.com/brafdlog/caspion) Automatically exports transactions from Israeli financial institutions to YNAB (and other budget tools).
 
 - [Categorization Budget Helper](https://github.com/plmrph/budget-helper) a local, open-source app that speeds up YNAB transaction review. It batch-syncs with YNAB, can search your email for relevant emails, and uses a locally trained ML model to learn patterns (e.g., same payee ≠ same category depending on amount or day).
